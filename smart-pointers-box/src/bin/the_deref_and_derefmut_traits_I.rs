@@ -27,7 +27,7 @@ impl<T> DerefMut for CustomBox<T> {
 fn main() {
     let mut boxy: Box<f64> = Box::new(3.14);
     *boxy = 6.28;
-    println!("{}", *boxy); // 25
+    println!("{}", *boxy); // 6.28
 
     let mut custom_boxy = CustomBox::new(4);
     *custom_boxy = 25;

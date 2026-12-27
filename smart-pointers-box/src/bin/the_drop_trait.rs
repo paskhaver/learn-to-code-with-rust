@@ -33,7 +33,7 @@ impl<T, U> Drop for CustomBox<T, U> {
 fn main() {
     let mut boxy: Box<f64> = Box::new(3.14);
     *boxy = 6.28;
-    println!("{}", *boxy); // 25
+    println!("{}", *boxy); // 6.28
 
     let mut custom_boxy = CustomBox::new(3.14, "Hello");
     *custom_boxy = "Goodbye";

@@ -42,5 +42,5 @@ fn main() {
     // }
 
     let items: Vec<String> = outfit.iter().map(|item| item.wear()).collect();
-    println!("{:?}", items); // ["Cotton pants", "Red tie"]
+    println!("{:?}", items); // ["34 Cotton pants", "Red tie"]
 }

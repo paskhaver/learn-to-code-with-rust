@@ -7,6 +7,6 @@ fn main() {
     let sushi_raw_mutable_pointer_2 = &raw mut sushi;
 
     unsafe {
-        println!("{}", *sushi_raw_pointer_1, *sushi_raw_pointer_2);
+        println!("{} {}", *sushi_raw_pointer_1, *sushi_raw_pointer_2);
     }
 }
